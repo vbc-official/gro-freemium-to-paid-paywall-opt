@@ -1,0 +1,17 @@
+{
+  "name": "gro-freemium-to-paid-paywall-opt",
+  "displayName": "Optimizing Freemium Limits, Trial Prompts, and Upgrade Paywalls (Tối ưu giới hạn Freemium, lời nhắc dùng thử và Paywall nâng cấp trả phí)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-freemium-to-paid-paywall-opt",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Optimizing Freemium Limits, Trial Prompts, and Upgrade Paywalls | Tối ưu giới hạn Freemium, lời nhắc dùng thử và Paywall nâng cấp trả phí - Tinh chỉnh hạn mức bản miễn phí",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-freemium-to-paid-paywall-opt (Tối ưu giới hạn Freemium, lời nhắc dùng thử và Paywall nâng cấp trả phí) to my current task",
+    "Validate inputs and checklist for gro-freemium-to-paid-paywall-opt"
+  ]
+}
